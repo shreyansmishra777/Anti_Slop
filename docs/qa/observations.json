@@ -1,0 +1,4419 @@
+{
+  "hashes": [
+    "e16435e22391d02c7e7f25bb08d3ca31a1f4b7ce506185038c08ee2401b3d47d",
+    "507bc2ef05d4bf3e5bd596f8536b074941ad1d781bec79851c2ad2a3fdf268c7"
+  ],
+  "browser": "Edg/159.0.4402.55",
+  "tests": {
+    "file-picker full redesign": [
+      "chainyard.html",
+      "full",
+      "50",
+      "85",
+      "Good · 18 resolved · 2 open",
+      "Draft"
+    ],
+    "chainyard.html original byte equality": true,
+    "paint.css original byte equality": true,
+    "approval": [
+      "chainyard.html",
+      "full",
+      "50",
+      "85",
+      "Good · 18 resolved · 2 open",
+      "Approved"
+    ],
+    "CSS matches style blocks": true,
+    "desktop changed selectors": [],
+    "desktop pixel comparison": {
+      "pixels": 1319936,
+      "differences": 0,
+      "corners": 0
+    },
+    "mobile changed selectors": [],
+    "mobile pixel comparison": {
+      "pixels": 813930,
+      "differences": 0,
+      "corners": 0
+    },
+    "targets and form": {
+      "links": [
+        [
+          "#work",
+          true
+        ],
+        [
+          "#visit",
+          true
+        ],
+        [
+          "#visit",
+          true
+        ],
+        [
+          "#work",
+          true
+        ],
+        [
+          "#prices",
+          true
+        ],
+        [
+          "#gear",
+          true
+        ],
+        [
+          "#brake",
+          true
+        ],
+        [
+          "#wheel",
+          true
+        ]
+      ],
+      "required": true,
+      "method": "get"
+    },
+    "desktop CSS replay": {
+      "pixels": 1319936,
+      "differences": 0,
+      "corners": 0
+    },
+    "mobile CSS replay": {
+      "pixels": 813930,
+      "differences": 0,
+      "corners": 0
+    },
+    "live exported link": "#work",
+    "live exported GET": "?model=Road+bike#visit",
+    "preview limits": true,
+    "history": "Session history\nOriginal\n50 / 100\nFull Transformation\n85 / 100\nView 1 · Original\nView 2 · Full Transformation\nLast redesign passes\n\nPass 1 · 85 / 100 · Accepted · Open: reviews, stats\n\nUndo removes the draft first, then restores each approved version. Analyzing another page starts a new session.",
+    "breakdown": "Original → redesign\nMeasured out of 100\n77 → 89\nFinding deductions\n27 → 4\nAnalysis limits\n0 → 0\nQuality estimate\n50 → 85\n\nExcellent 90+ · Good 75–89 · Average 55–74 · Needs work below 55. Automated estimate. Taste, originality and factual accuracy need human judgment.\n\nEach measure combines the average across three widths (⅔) and the weakest width (⅓). Expand a category to see how to improve.\n\n20 of 20 core rules run · 30 checks across three widths · Medium confidence.\n\nVisual hierarchy\n12 → 13 / 20\nCategory deductions\n3 → 0\nHeading emphasis\n8 → 7 / 10\n\nDesktop, tablet, mobile · 10, 7, 6\n\nUse a clear size or weight change between the page title and body.\n\nSection hierarchy\n7 → 6 / 10\n\nDesktop, tablet, mobile · 9, 7, 5\n\nMake section headings distinct from body text and subordinate to the page title.\n\nLayout & spacing\n13 → 18 / 20\nTypography\n7 → 15 / 15\nContent clarity\n4 → 10 / 15\nColor & identity\n3 → 10 / 10\nAccessibility\n9 → 9 / 10\nComponent consistency\n2 → 5 / 5\nMotion & clutter\n0 → 5 / 5\n\nEach category deducts its measured points × severity weight ÷ (category maximum + severity weight), rounded once. Related findings share the strongest deduction. Limitations affect confidence.\n\nServices design plan\n\nSuggested accent #124f87 · text #102b43 · canvas #ffffff · display \"Segoe UI\", system-ui, sans-serif · radius 4px · 4px spacing.",
+    "manual no-op rescan": [
+      "chainyard.html",
+      "full",
+      "50",
+      "85",
+      "Good · 18 resolved · 2 open",
+      "Draft"
+    ],
+    "undo to input": [
+      "chainyard.html",
+      "full",
+      "50",
+      "–",
+      "Needs work · 0 resolved · 20 open",
+      "No changes"
+    ],
+    "individual glow": [
+      "none",
+      "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))"
+    ],
+    "bulk from single": [
+      "chainyard.html",
+      "full",
+      "50",
+      "72",
+      "Average · 12 resolved · 8 open",
+      "Draft"
+    ],
+    "quick visual": [
+      "none",
+      "none",
+      "Elevate your everyday"
+    ],
+    "Quick": [
+      "chainyard.html",
+      "quick",
+      "50",
+      "72",
+      "Average · 12 resolved · 8 open",
+      "Draft"
+    ],
+    "Smart": [
+      "chainyard.html",
+      "smart",
+      "50",
+      "84",
+      "Good · 18 resolved · 2 open",
+      "Draft"
+    ],
+    "Full": [
+      "chainyard.html",
+      "full",
+      "50",
+      "85",
+      "Good · 18 resolved · 2 open",
+      "Draft"
+    ],
+    "repeat full": [
+      "chainyard.html",
+      "full",
+      "50",
+      "85",
+      "Good · 18 resolved · 2 open",
+      "Approved"
+    ],
+    "tablet": [
+      -15,
+      [],
+      []
+    ],
+    "expand": true,
+    "linked scroll": [
+      250,
+      375
+    ],
+    "unlinked scroll": [
+      360,
+      375
+    ],
+    "custom prompt": true,
+    "system clipboard": "unverified · use --test-clipboard to opt in",
+    "source editor": true,
+    "empty input validation": "Paste HTML or CSS, choose files, or load an example.",
+    "pasted download": [
+      "Chainyard — Bicycle repairs in Patia",
+      "full",
+      "85",
+      "–",
+      "Good · 0 resolved · 2 open",
+      "No changes"
+    ],
+    "standalone CSS": [
+      "paint.css",
+      "full",
+      "44",
+      "68",
+      "0 CSS matches · Page appearance unverified",
+      "Draft"
+    ],
+    "CSS editor download matches": true,
+    "standalone stylesheet rendered on original DOM": [
+      [
+        "none",
+        "rgb(23, 46, 48)",
+        "none",
+        "none"
+      ],
+      [
+        "none",
+        "rgb(23, 46, 48)",
+        "none",
+        "none"
+      ],
+      [
+        "none",
+        "rgb(23, 46, 48)",
+        "none",
+        "none"
+      ]
+    ],
+    "legacy loader": [
+      "StudioFlow · Sample",
+      "full",
+      "46",
+      "85",
+      "Good · 14 resolved · 0 open",
+      "Draft"
+    ],
+    "sample loader": [
+      "NovaBoost · Sample",
+      "full",
+      "58",
+      "86",
+      "Good · 13 resolved · 0 open",
+      "Draft"
+    ],
+    "phone workspace fit": true
+  },
+  "views": {
+    "desktop-before": {
+      "clip": {
+        "x": 72,
+        "y": 184,
+        "width": 1024,
+        "height": 1464,
+        "scale": 1
+      },
+      "rows": {
+        "nav": [
+          {
+            "text": "Chainyard\n🔧 Repairs\n🚲 Visit us",
+            "box": [
+              0,
+              0,
+              1024,
+              61
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "17px 23px",
+            "gap": "15px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "nav a": [
+          {
+            "text": "🔧 Repairs",
+            "box": [
+              826.75,
+              17,
+              81.546875,
+              27
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(0, 0, 238)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(0, 0, 238)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "3px"
+          },
+          {
+            "text": "🚲 Visit us",
+            "box": [
+              923.296875,
+              18.5,
+              77.703125,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(0, 0, 238)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(0, 0, 238)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch": [
+          {
+            "text": "Introducing the future\nElevate your everyday\n\nBook a bicycle repair in Patia. We offer seamless appointments and cutting-edge service.\n\nBook a repair\nBrowse repairs\nSee prices",
+            "box": [
+              0,
+              61,
+              1024,
+              312.796875
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(115deg, rgb(236, 219, 255), rgb(197, 151, 250))",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "31px 17px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".pearl": [
+          {
+            "text": "",
+            "box": [
+              801.609375,
+              117.296875,
+              120,
+              120
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "radial-gradient(circle at 25% 20%, rgb(255, 255, 255), rgb(194, 71, 249), rgb(99, 51, 188))",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "blur(3px)",
+            "borderRadius": "50%",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".flag": [
+          {
+            "text": "Introducing the future",
+            "box": [
+              415.390625,
+              92,
+              193.21875,
+              38
+            ],
+            "display": "inline-block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "200px",
+            "padding": "7px 21px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "h1": [
+          {
+            "text": "Elevate your everyday",
+            "box": [
+              17,
+              149,
+              990,
+              52.796875
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgba(0, 0, 0, 0)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "48px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch p": [
+          {
+            "text": "Book a bicycle repair in Patia. We offer seamless appointments and cutting-edge service.",
+            "box": [
+              267,
+              220.796875,
+              490,
+              48
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".choices": [
+          {
+            "text": "Book a repair\nBrowse repairs\nSee prices",
+            "box": [
+              17,
+              289.796875,
+              990,
+              53
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "13px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".jump": [
+          {
+            "text": "Book a repair",
+            "box": [
+              297.265625,
+              279.73699951171875,
+              137.171875,
+              53
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(173, 50, 255) 0px 0px 26px 0px",
+            "filter": "none",
+            "borderRadius": "80px",
+            "padding": "13px 21px",
+            "gap": "normal",
+            "animationName": "hop",
+            "transform": "matrix(1, 0, 0, 1, 0, -10.0599)",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Browse repairs",
+            "box": [
+              447.4375,
+              279.73699951171875,
+              148.703125,
+              53
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(173, 50, 255) 0px 0px 26px 0px",
+            "filter": "none",
+            "borderRadius": "80px",
+            "padding": "13px 21px",
+            "gap": "normal",
+            "animationName": "hop",
+            "transform": "matrix(1, 0, 0, 1, 0, -10.0599)",
+            "borderBottomWidth": "3px"
+          },
+          {
+            "text": "See prices",
+            "box": [
+              609.140625,
+              279.73699951171875,
+              117.59375,
+              53
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(173, 50, 255) 0px 0px 26px 0px",
+            "filter": "none",
+            "borderRadius": "80px",
+            "padding": "13px 21px",
+            "gap": "normal",
+            "animationName": "hop",
+            "transform": "matrix(1, 0, 0, 1, 0, -10.0599)",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".numbers": [
+          {
+            "text": "40K+ riders\n99% happy\n12K repairs",
+            "box": [
+              0,
+              373.796875,
+              1024,
+              95
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(115deg, rgb(236, 219, 255), rgb(197, 151, 250))",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "22px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "31px 17px",
+            "gap": "19px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#work small": [
+          {
+            "text": "OUR WORKSHOP",
+            "box": [
+              461.984375,
+              508.796875,
+              100.015625,
+              10
+            ],
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "9px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article": [
+          {
+            "text": "⚙\nGears\n\nAll the power you need.\n\nGear details",
+            "box": [
+              17,
+              599.609375,
+              318.65625,
+              211.515625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(228, 179, 255) 0px 0px 17px 0px",
+            "filter": "none",
+            "borderRadius": "56px",
+            "padding": "17px 13px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉\nBrakes\n\nAll the power you need.\n\nBrake details",
+            "box": [
+              352.65625,
+              599.609375,
+              318.671875,
+              211.515625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(228, 179, 255) 0px 0px 17px 0px",
+            "filter": "none",
+            "borderRadius": "56px",
+            "padding": "17px 13px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣\nWheels\n\nAll the power you need.\n\nWheel details",
+            "box": [
+              688.328125,
+              599.609375,
+              318.65625,
+              211.515625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(228, 179, 255) 0px 0px 17px 0px",
+            "filter": "none",
+            "borderRadius": "56px",
+            "padding": "17px 13px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".symbol": [
+          {
+            "text": "⚙",
+            "box": [
+              152.328125,
+              616.609375,
+              48,
+              48
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(211, 29, 80)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "23px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉",
+            "box": [
+              487.984375,
+              616.609375,
+              48,
+              48
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(4, 104, 222)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "23px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣",
+            "box": [
+              823.65625,
+              616.609375,
+              48,
+              48
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(2, 131, 111)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "23px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article p": [
+          {
+            "text": "All the power you need.",
+            "box": [
+              30,
+              730.125,
+              292.65625,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "All the power you need.",
+            "box": [
+              365.65625,
+              730.125,
+              292.671875,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "All the power you need.",
+            "box": [
+              701.328125,
+              730.125,
+              292.65625,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#prices h2": [
+          {
+            "text": "Workshop rates",
+            "box": [
+              17,
+              893.03125,
+              990,
+              36
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(182, 53, 3)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(182, 53, 3)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "24px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "blockquote": [
+          {
+            "text": "“Best service in town. My bike feels brand new!”",
+            "box": [
+              57,
+              1206.75,
+              910,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "form": [
+          {
+            "text": "Bicycle model  Request slot",
+            "box": [
+              17,
+              1384.5625,
+              990,
+              46
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "button": [
+          {
+            "text": "Request slot",
+            "box": [
+              620.828125,
+              1386.5625,
+              106.9375,
+              42
+            ],
+            "display": "inline-block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(214, 25, 85)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "9px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "pseudo": "none",
+        "motion": [
+          "hop",
+          "hop",
+          "hop"
+        ],
+        "offGrid": [
+          [
+            "NAV.",
+            "paddingTop",
+            17
+          ],
+          [
+            "NAV.",
+            "paddingRight",
+            23
+          ],
+          [
+            "NAV.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "NAV.",
+            "paddingLeft",
+            23
+          ],
+          [
+            "NAV.",
+            "rowGap",
+            15
+          ],
+          [
+            "NAV.",
+            "columnGap",
+            15
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "SPAN.flag",
+            "paddingTop",
+            7
+          ],
+          [
+            "SPAN.flag",
+            "paddingRight",
+            21
+          ],
+          [
+            "SPAN.flag",
+            "paddingBottom",
+            7
+          ],
+          [
+            "SPAN.flag",
+            "paddingLeft",
+            21
+          ],
+          [
+            "H1.",
+            "marginTop",
+            19
+          ],
+          [
+            "H1.",
+            "marginBottom",
+            19
+          ],
+          [
+            "P.",
+            "marginBottom",
+            21
+          ],
+          [
+            "DIV.choices",
+            "rowGap",
+            13
+          ],
+          [
+            "DIV.choices",
+            "columnGap",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingTop",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingRight",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingBottom",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingLeft",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingTop",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingRight",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingBottom",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingLeft",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingTop",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingRight",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingBottom",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingLeft",
+            21
+          ],
+          [
+            "SECTION.numbers",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.numbers",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.numbers",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.numbers",
+            "paddingLeft",
+            17
+          ],
+          [
+            "SECTION.numbers",
+            "rowGap",
+            19
+          ],
+          [
+            "SECTION.numbers",
+            "columnGap",
+            19
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "DIV.trio",
+            "rowGap",
+            17
+          ],
+          [
+            "DIV.trio",
+            "columnGap",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingTop",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingRight",
+            13
+          ],
+          [
+            "ARTICLE.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingLeft",
+            13
+          ],
+          [
+            "H3.",
+            "marginTop",
+            18.72
+          ],
+          [
+            "H3.",
+            "marginBottom",
+            18.72
+          ],
+          [
+            "ARTICLE.",
+            "paddingTop",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingRight",
+            13
+          ],
+          [
+            "ARTICLE.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingLeft",
+            13
+          ],
+          [
+            "H3.",
+            "marginTop",
+            18.72
+          ],
+          [
+            "H3.",
+            "marginBottom",
+            18.72
+          ],
+          [
+            "ARTICLE.",
+            "paddingTop",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingRight",
+            13
+          ],
+          [
+            "ARTICLE.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingLeft",
+            13
+          ],
+          [
+            "H3.",
+            "marginTop",
+            18.72
+          ],
+          [
+            "H3.",
+            "marginBottom",
+            18.72
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "SECTION.praise",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.praise",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.praise",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.praise",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "INPUT.",
+            "paddingTop",
+            9
+          ],
+          [
+            "INPUT.",
+            "paddingRight",
+            9
+          ],
+          [
+            "INPUT.",
+            "paddingBottom",
+            9
+          ],
+          [
+            "INPUT.",
+            "paddingLeft",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingTop",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingRight",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingBottom",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingLeft",
+            9
+          ]
+        ],
+        "overflow": 0,
+        "hidden": [],
+        "secondTransform": "matrix(1, 0, 0, 1, 0, -10.8636)"
+      }
+    },
+    "desktop-after": {
+      "clip": {
+        "x": 72,
+        "y": 184,
+        "width": 1024,
+        "height": 1289,
+        "scale": 1
+      },
+      "rows": {
+        "nav": [
+          {
+            "text": "Chainyard\nRepairs\nVisit us",
+            "box": [
+              0,
+              0,
+              1024,
+              73
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "16px 52px",
+            "gap": "8px 24px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "1px"
+          }
+        ],
+        "nav a": [
+          {
+            "text": "Repairs",
+            "box": [
+              849.65625,
+              16,
+              49.640625,
+              40
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "15px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "3px"
+          },
+          {
+            "text": "Visit us",
+            "box": [
+              923.296875,
+              16,
+              48.703125,
+              40
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "15px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch": [
+          {
+            "text": "Book a bicycle repair in Patia\n\nAppointments and service · Gears, Brakes, Wheels\n\nBook a repair\nBrowse repairs\nSee prices",
+            "box": [
+              0,
+              73,
+              1024,
+              234.375
+            ],
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "60px 52px",
+            "gap": "24px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".pearl": [
+          {
+            "text": "",
+            "box": [
+              0,
+              306.375,
+              1024,
+              1
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(182, 198, 195)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".flag": [],
+        "h1": [
+          {
+            "text": "Book a bicycle repair in Patia",
+            "box": [
+              52,
+              137,
+              492.796875,
+              110.375
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+            "fontSize": "50.176px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch p": [
+          {
+            "text": "Appointments and service · Gears, Brakes, Wheels",
+            "box": [
+              568.796875,
+              143.015625,
+              403.203125,
+              26.34375
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".choices": [
+          {
+            "text": "Book a repair\nBrowse repairs\nSee prices",
+            "box": [
+              568.796875,
+              193.359375,
+              403.203125,
+              48
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "8px 24px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".jump": [
+          {
+            "text": "Book a repair",
+            "box": [
+              568.796875,
+              193.359375,
+              136.515625,
+              48
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(18, 79, 135)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 20px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Browse repairs",
+            "box": [
+              729.3125,
+              193.359375,
+              106.09375,
+              48
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "See prices",
+            "box": [
+              859.40625,
+              193.359375,
+              72.78125,
+              48
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".numbers": [
+          {
+            "text": "40K+ riders\n99% happy\n12K repairs",
+            "box": [
+              0,
+              715.4375,
+              1024,
+              74.59375
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgb(237, 244, 249)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px 52px",
+            "gap": "8px 32px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#work small": [
+          {
+            "text": "OUR WORKSHOP",
+            "box": [
+              52,
+              357.375,
+              108.28125,
+              19
+            ],
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article": [
+          {
+            "text": "⚙\nGears\n\nGear adjustment costs ₹250.\n\nGear details",
+            "box": [
+              52,
+              446.21875,
+              290.65625,
+              225.21875
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉\nBrakes\n\nBrake pad fitting costs ₹150 per wheel.\n\nBrake details",
+            "box": [
+              366.65625,
+              446.21875,
+              290.671875,
+              225.21875
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣\nWheels\n\nWheel truing starts at ₹300.\n\nWheel details",
+            "box": [
+              681.328125,
+              446.21875,
+              290.65625,
+              225.21875
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".symbol": [
+          {
+            "text": "⚙",
+            "box": [
+              76,
+              473.21875,
+              19.390625,
+              29.890625
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "23px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉",
+            "box": [
+              390.65625,
+              473.21875,
+              19.21875,
+              29.890625
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "23px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣",
+            "box": [
+              705.328125,
+              473.21875,
+              20.4375,
+              29.890625
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "23px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article p": [
+          {
+            "text": "Gear adjustment costs ₹250.",
+            "box": [
+              76,
+              557.0625,
+              242.65625,
+              25.59375
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Brake pad fitting costs ₹150 per wheel.",
+            "box": [
+              390.65625,
+              557.0625,
+              242.671875,
+              51.1875
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Wheel truing starts at ₹300.",
+            "box": [
+              705.328125,
+              557.0625,
+              242.65625,
+              25.59375
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#prices h2": [
+          {
+            "text": "Workshop rates",
+            "box": [
+              52,
+              835.03125,
+              337.4375,
+              38.65625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+            "fontSize": "32.768px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "blockquote": [
+          {
+            "text": "“Best service in town. My bike feels brand new!”",
+            "box": [
+              421.4375,
+              1057.59375,
+              550.5625,
+              32.765625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "20.48px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "form": [
+          {
+            "text": "Bicycle model\nRequest slot",
+            "box": [
+              421.4375,
+              1191.359375,
+              550.5625,
+              51.59375
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "12px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "button": [
+          {
+            "text": "Request slot",
+            "box": [
+              755.53125,
+              1192.15625,
+              131.015625,
+              50
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(18, 79, 135)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 20px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "1px"
+          }
+        ],
+        "pseudo": "none",
+        "motion": [],
+        "offGrid": [],
+        "overflow": 0,
+        "hidden": [],
+        "secondTransform": "none"
+      }
+    },
+    "mobile-before": {
+      "clip": {
+        "x": 389,
+        "y": 184,
+        "width": 390,
+        "height": 2259,
+        "scale": 1
+      },
+      "rows": {
+        "nav": [
+          {
+            "text": "Chainyard\n🔧 Repairs\n🚲 Visit us",
+            "box": [
+              0,
+              0,
+              390,
+              61
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "17px 23px",
+            "gap": "15px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "nav a": [
+          {
+            "text": "🔧 Repairs",
+            "box": [
+              192.75,
+              17,
+              81.546875,
+              27
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(0, 0, 238)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(0, 0, 238)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "3px"
+          },
+          {
+            "text": "🚲 Visit us",
+            "box": [
+              289.296875,
+              18.5,
+              77.703125,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(0, 0, 238)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(0, 0, 238)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch": [
+          {
+            "text": "Introducing the future\nElevate your everyday\n\nBook a bicycle repair in Patia. We offer seamless appointments and cutting-edge service.\n\nBook a repair\nBrowse repairs\nSee prices",
+            "box": [
+              0,
+              61,
+              390,
+              463
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(115deg, rgb(236, 219, 255), rgb(197, 151, 250))",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "31px 17px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".pearl": [
+          {
+            "text": "",
+            "box": [
+              231,
+              144.328125,
+              120,
+              120
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "radial-gradient(circle at 25% 20%, rgb(255, 255, 255), rgb(194, 71, 249), rgb(99, 51, 188))",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "blur(3px)",
+            "borderRadius": "50%",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".flag": [
+          {
+            "text": "Introducing the future",
+            "box": [
+              98.390625,
+              92,
+              193.21875,
+              38
+            ],
+            "display": "inline-block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "200px",
+            "padding": "7px 21px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "h1": [
+          {
+            "text": "Elevate your everyday",
+            "box": [
+              17,
+              149,
+              356,
+              77
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgba(0, 0, 0, 0)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "35px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch p": [
+          {
+            "text": "Book a bicycle repair in Patia. We offer seamless appointments and cutting-edge service.",
+            "box": [
+              17,
+              245,
+              356,
+              48
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".choices": [
+          {
+            "text": "Book a repair\nBrowse repairs\nSee prices",
+            "box": [
+              17,
+              314,
+              356,
+              179
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px 17px",
+            "gap": "13px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".jump": [
+          {
+            "text": "Book a repair",
+            "box": [
+              34,
+              310.3883056640625,
+              322,
+              50
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(173, 50, 255) 0px 0px 26px 0px",
+            "filter": "none",
+            "borderRadius": "80px",
+            "padding": "13px 21px",
+            "gap": "normal",
+            "animationName": "hop",
+            "transform": "matrix(1, 0, 0, 1, 0, -3.6117)",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Browse repairs",
+            "box": [
+              34,
+              373.3883056640625,
+              322,
+              53
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(173, 50, 255) 0px 0px 26px 0px",
+            "filter": "none",
+            "borderRadius": "80px",
+            "padding": "13px 21px",
+            "gap": "normal",
+            "animationName": "hop",
+            "transform": "matrix(1, 0, 0, 1, 0, -3.6117)",
+            "borderBottomWidth": "3px"
+          },
+          {
+            "text": "See prices",
+            "box": [
+              34,
+              439.3883056640625,
+              322,
+              50
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(173, 50, 255) 0px 0px 26px 0px",
+            "filter": "none",
+            "borderRadius": "80px",
+            "padding": "13px 21px",
+            "gap": "normal",
+            "animationName": "hop",
+            "transform": "matrix(1, 0, 0, 1, 0, -3.6117)",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".numbers": [
+          {
+            "text": "40K+ riders\n99% happy\n12K repairs",
+            "box": [
+              0,
+              524,
+              390,
+              147
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "linear-gradient(115deg, rgb(236, 219, 255), rgb(197, 151, 250))",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "22px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "31px 17px",
+            "gap": "19px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#work small": [
+          {
+            "text": "OUR WORKSHOP",
+            "box": [
+              144.984375,
+              711,
+              100.015625,
+              10
+            ],
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "9px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article": [
+          {
+            "text": "⚙\nGears\n\nAll the power you need.\n\nGear details",
+            "box": [
+              17,
+              801.8125,
+              356,
+              211.515625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(228, 179, 255) 0px 0px 17px 0px",
+            "filter": "none",
+            "borderRadius": "56px",
+            "padding": "17px 13px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉\nBrakes\n\nAll the power you need.\n\nBrake details",
+            "box": [
+              17,
+              1030.328125,
+              356,
+              211.515625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(228, 179, 255) 0px 0px 17px 0px",
+            "filter": "none",
+            "borderRadius": "56px",
+            "padding": "17px 13px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣\nWheels\n\nAll the power you need.\n\nWheel details",
+            "box": [
+              17,
+              1258.84375,
+              356,
+              211.515625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "rgb(228, 179, 255) 0px 0px 17px 0px",
+            "filter": "none",
+            "borderRadius": "56px",
+            "padding": "17px 13px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".symbol": [
+          {
+            "text": "⚙",
+            "box": [
+              171,
+              818.8125,
+              48,
+              48
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(211, 29, 80)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "23px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉",
+            "box": [
+              171,
+              1047.328125,
+              48,
+              48
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(4, 104, 222)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "23px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣",
+            "box": [
+              171,
+              1275.84375,
+              48,
+              48
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(2, 131, 111)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "23px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article p": [
+          {
+            "text": "All the power you need.",
+            "box": [
+              30,
+              932.328125,
+              330,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "All the power you need.",
+            "box": [
+              30,
+              1160.84375,
+              330,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "All the power you need.",
+            "box": [
+              30,
+              1389.359375,
+              330,
+              24
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#prices h2": [
+          {
+            "text": "Workshop rates",
+            "box": [
+              17,
+              1552.265625,
+              356,
+              36
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(182, 53, 3)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(182, 53, 3)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "24px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "blockquote": [
+          {
+            "text": "“Best service in town. My bike feels brand new!”",
+            "box": [
+              57,
+              1865.984375,
+              276,
+              48
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "form": [
+          {
+            "text": "Bicycle model\nRequest slot",
+            "box": [
+              17,
+              2067.796875,
+              356,
+              134
+            ],
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(36, 16, 65)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(36, 16, 65)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "11px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "button": [
+          {
+            "text": "Request slot",
+            "box": [
+              17,
+              2159.796875,
+              356,
+              42
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(214, 25, 85)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "Arial, sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "9px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "pseudo": "radial-gradient(rgb(255, 255, 255), rgb(128, 0, 128))",
+        "motion": [
+          "hop",
+          "hop",
+          "hop"
+        ],
+        "offGrid": [
+          [
+            "NAV.",
+            "paddingTop",
+            17
+          ],
+          [
+            "NAV.",
+            "paddingRight",
+            23
+          ],
+          [
+            "NAV.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "NAV.",
+            "paddingLeft",
+            23
+          ],
+          [
+            "NAV.",
+            "rowGap",
+            15
+          ],
+          [
+            "NAV.",
+            "columnGap",
+            15
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "SPAN.flag",
+            "paddingTop",
+            7
+          ],
+          [
+            "SPAN.flag",
+            "paddingRight",
+            21
+          ],
+          [
+            "SPAN.flag",
+            "paddingBottom",
+            7
+          ],
+          [
+            "SPAN.flag",
+            "paddingLeft",
+            21
+          ],
+          [
+            "H1.",
+            "marginTop",
+            19
+          ],
+          [
+            "H1.",
+            "marginBottom",
+            19
+          ],
+          [
+            "P.",
+            "marginBottom",
+            21
+          ],
+          [
+            "DIV.choices",
+            "paddingRight",
+            17
+          ],
+          [
+            "DIV.choices",
+            "paddingLeft",
+            17
+          ],
+          [
+            "DIV.choices",
+            "rowGap",
+            13
+          ],
+          [
+            "DIV.choices",
+            "columnGap",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingTop",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingRight",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingBottom",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingLeft",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingTop",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingRight",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingBottom",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingLeft",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingTop",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingRight",
+            21
+          ],
+          [
+            "A.jump",
+            "paddingBottom",
+            13
+          ],
+          [
+            "A.jump",
+            "paddingLeft",
+            21
+          ],
+          [
+            "SECTION.numbers",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.numbers",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.numbers",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.numbers",
+            "paddingLeft",
+            17
+          ],
+          [
+            "SECTION.numbers",
+            "rowGap",
+            19
+          ],
+          [
+            "SECTION.numbers",
+            "columnGap",
+            19
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "DIV.trio",
+            "rowGap",
+            17
+          ],
+          [
+            "DIV.trio",
+            "columnGap",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingTop",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingRight",
+            13
+          ],
+          [
+            "ARTICLE.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingLeft",
+            13
+          ],
+          [
+            "H3.",
+            "marginTop",
+            18.72
+          ],
+          [
+            "H3.",
+            "marginBottom",
+            18.72
+          ],
+          [
+            "ARTICLE.",
+            "paddingTop",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingRight",
+            13
+          ],
+          [
+            "ARTICLE.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingLeft",
+            13
+          ],
+          [
+            "H3.",
+            "marginTop",
+            18.72
+          ],
+          [
+            "H3.",
+            "marginBottom",
+            18.72
+          ],
+          [
+            "ARTICLE.",
+            "paddingTop",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingRight",
+            13
+          ],
+          [
+            "ARTICLE.",
+            "paddingBottom",
+            17
+          ],
+          [
+            "ARTICLE.",
+            "paddingLeft",
+            13
+          ],
+          [
+            "H3.",
+            "marginTop",
+            18.72
+          ],
+          [
+            "H3.",
+            "marginBottom",
+            18.72
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "SECTION.praise",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.praise",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.praise",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.praise",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "SECTION.",
+            "paddingTop",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingRight",
+            17
+          ],
+          [
+            "SECTION.",
+            "paddingBottom",
+            31
+          ],
+          [
+            "SECTION.",
+            "paddingLeft",
+            17
+          ],
+          [
+            "H2.",
+            "marginTop",
+            19.92
+          ],
+          [
+            "H2.",
+            "marginBottom",
+            19.92
+          ],
+          [
+            "FORM.",
+            "rowGap",
+            11
+          ],
+          [
+            "FORM.",
+            "columnGap",
+            11
+          ],
+          [
+            "INPUT.",
+            "paddingTop",
+            9
+          ],
+          [
+            "INPUT.",
+            "paddingRight",
+            9
+          ],
+          [
+            "INPUT.",
+            "paddingBottom",
+            9
+          ],
+          [
+            "INPUT.",
+            "paddingLeft",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingTop",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingRight",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingBottom",
+            9
+          ],
+          [
+            "BUTTON.",
+            "paddingLeft",
+            9
+          ]
+        ],
+        "overflow": 0,
+        "hidden": [],
+        "secondTransform": "matrix(1, 0, 0, 1, 0, -8.67707)"
+      }
+    },
+    "mobile-after": {
+      "clip": {
+        "x": 389,
+        "y": 184,
+        "width": 390,
+        "height": 2087,
+        "scale": 1
+      },
+      "rows": {
+        "nav": [
+          {
+            "text": "Chainyard\nRepairs\nVisit us",
+            "box": [
+              0,
+              0,
+              390,
+              73
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "16px 20px",
+            "gap": "8px 24px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "1px"
+          }
+        ],
+        "nav a": [
+          {
+            "text": "Repairs",
+            "box": [
+              247.65625,
+              16,
+              49.640625,
+              40
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "15px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "3px"
+          },
+          {
+            "text": "Visit us",
+            "box": [
+              321.296875,
+              16,
+              48.703125,
+              40
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "15px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch": [
+          {
+            "text": "Book a bicycle repair in Patia\n\nAppointments and service · Gears, Brakes, Wheels\n\nBook a repair\nBrowse repairs\nSee prices",
+            "box": [
+              0,
+              73,
+              390,
+              359.46875
+            ],
+            "display": "grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "40px 20px",
+            "gap": "20px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".pearl": [
+          {
+            "text": "",
+            "box": [
+              0,
+              431.46875,
+              390,
+              1
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(182, 198, 195)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".flag": [],
+        "h1": [
+          {
+            "text": "Book a bicycle repair in Patia",
+            "box": [
+              20,
+              117,
+              350,
+              74.78125
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+            "fontSize": "34px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#pitch p": [
+          {
+            "text": "Appointments and service · Gears, Brakes, Wheels",
+            "box": [
+              20,
+              211.78125,
+              350,
+              52.6875
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".choices": [
+          {
+            "text": "Book a repair\nBrowse repairs\nSee prices",
+            "box": [
+              20,
+              288.46875,
+              350,
+              104
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "8px 24px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".jump": [
+          {
+            "text": "Book a repair",
+            "box": [
+              20,
+              288.46875,
+              350,
+              48
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(18, 79, 135)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 20px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Browse repairs",
+            "box": [
+              20,
+              344.46875,
+              106.09375,
+              48
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "See prices",
+            "box": [
+              150.09375,
+              344.46875,
+              72.78125,
+              48
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".numbers": [
+          {
+            "text": "40K+ riders\n99% happy\n12K repairs",
+            "box": [
+              0,
+              1240.5625,
+              390,
+              74.59375
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgb(237, 244, 249)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px 20px",
+            "gap": "8px 32px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#work small": [
+          {
+            "text": "OUR WORKSHOP",
+            "box": [
+              20,
+              482.46875,
+              108.28125,
+              19
+            ],
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "14px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article": [
+          {
+            "text": "⚙\nGears\n\nGear adjustment costs ₹250.\n\nGear details",
+            "box": [
+              20,
+              565.6875,
+              350,
+              199.625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉\nBrakes\n\nBrake pad fitting costs ₹150 per wheel.\n\nBrake details",
+            "box": [
+              20,
+              781.3125,
+              350,
+              199.625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣\nWheels\n\nWheel truing starts at ₹300.\n\nWheel details",
+            "box": [
+              20,
+              996.9375,
+              350,
+              199.625
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "24px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        ".symbol": [
+          {
+            "text": "⚙",
+            "box": [
+              44,
+              592.6875,
+              19.390625,
+              29.890625
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "23px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "◉",
+            "box": [
+              44,
+              808.3125,
+              19.21875,
+              29.890625
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "23px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "✣",
+            "box": [
+              44,
+              1023.9375,
+              20.4375,
+              29.890625
+            ],
+            "display": "inline-grid",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(18, 79, 135)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(18, 79, 135)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "23px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "13px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "article p": [
+          {
+            "text": "Gear adjustment costs ₹250.",
+            "box": [
+              44,
+              676.53125,
+              302,
+              25.59375
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Brake pad fitting costs ₹150 per wheel.",
+            "box": [
+              44,
+              892.15625,
+              302,
+              25.59375
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          },
+          {
+            "text": "Wheel truing starts at ₹300.",
+            "box": [
+              44,
+              1107.78125,
+              302,
+              25.59375
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "#prices h2": [
+          {
+            "text": "Workshop rates",
+            "box": [
+              20,
+              1360.15625,
+              350,
+              33.03125
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+            "fontSize": "28px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "blockquote": [
+          {
+            "text": "“Best service in town. My bike feels brand new!”",
+            "box": [
+              20,
+              1712.78125,
+              350,
+              60.78125
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(65, 89, 110)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(65, 89, 110)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "19px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "form": [
+          {
+            "text": "Bicycle model\nRequest slot",
+            "box": [
+              20,
+              1927.59375,
+              350,
+              113.59375
+            ],
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(16, 43, 67)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(16, 43, 67)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "17px",
+            "textAlign": "start",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "0px",
+            "padding": "0px",
+            "gap": "12px",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "0px"
+          }
+        ],
+        "button": [
+          {
+            "text": "Request slot",
+            "box": [
+              20,
+              1991.1875,
+              131.015625,
+              50
+            ],
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(18, 79, 135)",
+            "backgroundImage": "none",
+            "webkitTextFillColor": "rgb(255, 255, 255)",
+            "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+            "fontSize": "16px",
+            "textAlign": "center",
+            "boxShadow": "none",
+            "filter": "none",
+            "borderRadius": "4px",
+            "padding": "12px 20px",
+            "gap": "normal",
+            "animationName": "none",
+            "transform": "none",
+            "borderBottomWidth": "1px"
+          }
+        ],
+        "pseudo": "none",
+        "motion": [],
+        "offGrid": [],
+        "overflow": 0,
+        "hidden": [],
+        "secondTransform": "none"
+      }
+    }
+  },
+  "findings": [
+    [
+      "Testimonial needs a source",
+      "Manual review",
+      "reviews · weight 3 · −2 pts in current estimate",
+      "blockquote [49] · 1024/768/390px\n“Best service in town. My bike feels brand new!”Locate"
+    ],
+    [
+      "Statistics need context",
+      "Manual review",
+      "stats · weight 3 · −2 pts in current estimate",
+      "section.numbers [38] · 1024/768/390px\n40K+ riders99% happy12K repairsLocate"
+    ],
+    [
+      "Unclear headline",
+      "Resolved",
+      "headline · weight 7 · −2 pts in original",
+      "h1 [12] · 1024/768/390px\nElevate your everydayLocate"
+    ],
+    [
+      "Purple gradients",
+      "Resolved",
+      "purple · weight 6 · −2 pts in original",
+      "#pitch [9] · 1024/768/390px\nlinear-gradient(115deg, rgb(236, 219, 255), rgb(197, 151, 250))Locate",
+      "div.pearl [10] · 1024/768/390px\nradial-gradient(circle at 25% 20%, rgb(255, 255, 255), rgb(194, 71, 249), rgb(99, 51, 188))Locate",
+      "a.jump [15] · 1024/768/390px\nlinear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))Locate",
+      "a.jump [16] · 1024/768/390px\nlinear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))Locate",
+      "a.jump [17] · 1024/768/390px\nlinear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))Locate",
+      "section.numbers [18] · 1024/768/390px\nlinear-gradient(115deg, rgb(236, 219, 255), rgb(197, 151, 250))Locate",
+      "section.praise [46] · 1024/768/390px\nlinear-gradient(115deg, rgb(236, 219, 255), rgb(197, 151, 250))Locate",
+      "#pitch::after [9] · 390px\nradial-gradient(rgb(255, 255, 255), rgb(128, 0, 128))Locate"
+    ],
+    [
+      "Competing primary actions",
+      "Resolved",
+      "actions · weight 6 · −3 pts in original",
+      "a.jump [15] · 1024/768/390px\nBook a repairLocate",
+      "a.jump [16] · 1024/768/390px\nBrowse repairsLocate",
+      "a.jump [17] · 1024/768/390px\nSee pricesLocate"
+    ],
+    [
+      "Gradient lettering",
+      "Resolved",
+      "gradient-text · weight 5 · −3 pts in original",
+      "h1 [12] · 1024/768/390px\nlinear-gradient(125deg, rgb(115, 16, 205), rgb(173, 37, 252))Locate"
+    ],
+    [
+      "Glowing effects",
+      "Resolved",
+      "glow · weight 5 · −0 pts in original",
+      "a.jump [15] · 1024/768/390px\nrgb(173, 50, 255) 0px 0px 26px 0pxLocate",
+      "a.jump [16] · 1024/768/390px\nrgb(173, 50, 255) 0px 0px 26px 0pxLocate",
+      "a.jump [17] · 1024/768/390px\nrgb(173, 50, 255) 0px 0px 26px 0pxLocate",
+      "article [26] · 1024/768/390px\nrgb(228, 179, 255) 0px 0px 17px 0pxLocate",
+      "article [31] · 1024/768/390px\nrgb(228, 179, 255) 0px 0px 17px 0pxLocate",
+      "article [36] · 1024/768/390px\nrgb(228, 179, 255) 0px 0px 17px 0pxLocate"
+    ],
+    [
+      "Distracting motion",
+      "Resolved",
+      "motion · weight 5 · −1 pts in original",
+      "a.jump [15] · 1024/768/390px\nhopLocate",
+      "a.jump [16] · 1024/768/390px\nhopLocate",
+      "a.jump [17] · 1024/768/390px\nhopLocate"
+    ],
+    [
+      "Marketing clichés",
+      "Resolved",
+      "hype · weight 4 · −1 pts in original",
+      "p [13] · 1024/768/390px\nBook a bicycle repair in Patia. We offer seamless appointments and cutting-edge service.Locate"
+    ],
+    [
+      "Excessive centering",
+      "Resolved",
+      "center · weight 4 · −2 pts in original",
+      "h1 [12] · 1024/768/390px\nElevate your everydayLocate",
+      "p [13] · 1024/768/390px\nBook a bicycle repair in Patia. We offer seamless appointments and cutting-edge service.Locate",
+      "h2 [24] · 1024/768/390px\nRepairsLocate",
+      "h3 [28] · 1024/768/390px\nGearsLocate",
+      "p [29] · 1024/768/390px\nAll the power you need.Locate",
+      "h3 [33] · 1024/768/390px\nBrakesLocate",
+      "p [34] · 1024/768/390px\nAll the power you need.Locate",
+      "h3 [38] · 1024/768/390px\nWheelsLocate",
+      "p [39] · 1024/768/390px\nAll the power you need.Locate",
+      "h2 [42] · 1024/768/390px\nWorkshop ratesLocate",
+      "#gear [43] · 1024/768/390px\nGear adjustment costs ₹250.Locate",
+      "#brake [44] · 1024/768/390px\nBrake pad fitting costs ₹150 per wheel.Locate",
+      "#wheel [45] · 1024/768/390px\nWheel truing starts at ₹300.Locate",
+      "h2 [47] · 1024/768/390px\nRider storiesLocate",
+      "blockquote [48] · 1024/768/390px\n“Best service in town. My bike feels brand new!”Locate",
+      "h2 [50] · 1024/768/390px\nRequest a repair slotLocate",
+      "div.choices [14] · 1024/768/390px\nCentered action groupLocate"
+    ],
+    [
+      "Undifferentiated typography",
+      "Resolved",
+      "fonts · weight 4 · −2 pts in original",
+      "h1 [12] · 1024/768/390px\nArial, sans-serifLocate"
+    ],
+    [
+      "Uninformative cards",
+      "Resolved",
+      "cards · weight 4 · −1 pts in original",
+      "article [26] · 1024/768/390px\nDuplicate · All the power you need.Locate",
+      "article [31] · 1024/768/390px\nDuplicate · All the power you need.Locate",
+      "article [36] · 1024/768/390px\nDuplicate · All the power you need.Locate"
+    ],
+    [
+      "Competing accent colors",
+      "Resolved",
+      "palette · weight 4 · −1 pts in original",
+      "a [5] · 1024/768/390px\nrgb(0, 0, 238)Locate",
+      "span [6] · 1024/768/390px\nrgb(0, 0, 238)Locate",
+      "a [7] · 1024/768/390px\nrgb(0, 0, 238)Locate",
+      "span.symbol [27] · 1024/768/390px\nrgb(211, 29, 80)Locate",
+      "a [30] · 1024/768/390px\nrgb(0, 0, 238)Locate",
+      "span.symbol [32] · 1024/768/390px\nrgb(4, 104, 222)Locate",
+      "a [35] · 1024/768/390px\nrgb(0, 0, 238)Locate",
+      "span.symbol [37] · 1024/768/390px\nrgb(2, 131, 111)Locate",
+      "a [40] · 1024/768/390px\nrgb(0, 0, 238)Locate",
+      "h2 [42] · 1024/768/390px\nrgb(182, 53, 3)Locate",
+      "button [54] · 1024/768/390px\nrgb(214, 25, 85)Locate"
+    ],
+    [
+      "Decorative blobs",
+      "Resolved",
+      "blob · weight 3 · shared deduction in original",
+      "div.pearl [10] · 1024/768/390px\nblur(3px)Locate",
+      "#pitch::after [9] · 390px\nEmpty decorative layerLocate"
+    ],
+    [
+      "Generic headline badge",
+      "Resolved",
+      "badge · weight 3 · −1 pts in original",
+      "span.flag [11] · 1024/768/390px\nIntroducing the futureLocate"
+    ],
+    [
+      "Irregular spacing",
+      "Resolved",
+      "spacing · weight 3 · −2 pts in original",
+      "nav [3] · 1024/768/390px\npadding-top 17px · padding-right 23px · padding-bottom 17px · padding-left 23px · row-gap 15px · column-gap 15pxLocate",
+      "#pitch [9] · 1024/768/390px\npadding-top 31px · padding-right 17px · padding-bottom 31px · padding-left 17pxLocate",
+      "h1 [12] · 1024/768/390px\nmargin-top 19px · margin-bottom 19pxLocate",
+      "p [13] · 1024/768/390px\nmargin-bottom 21pxLocate",
+      "div.choices [14] · 1024/768/390px\nrow-gap 13px · column-gap 13pxLocate",
+      "a.jump [15] · 1024/768/390px\npadding-top 13px · padding-right 21px · padding-bottom 13px · padding-left 21pxLocate",
+      "a.jump [16] · 1024/768/390px\npadding-top 13px · padding-right 21px · padding-bottom 13px · padding-left 21pxLocate",
+      "a.jump [17] · 1024/768/390px\npadding-top 13px · padding-right 21px · padding-bottom 13px · padding-left 21pxLocate",
+      "section.numbers [18] · 1024/768/390px\npadding-top 31px · padding-right 17px · padding-bottom 31px · padding-left 17px · row-gap 19px · column-gap 19pxLocate",
+      "#work [22] · 1024/768/390px\npadding-top 31px · padding-right 17px · padding-bottom 31px · padding-left 17pxLocate",
+      "div.trio [25] · 1024/768/390px\nrow-gap 17px · column-gap 17pxLocate",
+      "article [26] · 1024/768/390px\npadding-top 17px · padding-right 13px · padding-bottom 17px · padding-left 13pxLocate",
+      "article [31] · 1024/768/390px\npadding-top 17px · padding-right 13px · padding-bottom 17px · padding-left 13pxLocate",
+      "article [36] · 1024/768/390px\npadding-top 17px · padding-right 13px · padding-bottom 17px · padding-left 13pxLocate",
+      "#prices [41] · 1024/768/390px\npadding-top 31px · padding-right 17px · padding-bottom 31px · padding-left 17pxLocate",
+      "section.praise [46] · 1024/768/390px\npadding-top 31px · padding-right 17px · padding-bottom 31px · padding-left 17pxLocate",
+      "#visit [49] · 1024/768/390px\npadding-top 31px · padding-right 17px · padding-bottom 31px · padding-left 17pxLocate",
+      "#bike [53] · 1024/768/390px\npadding-top 9px · padding-right 9px · padding-bottom 9px · padding-left 9pxLocate",
+      "button [54] · 1024/768/390px\npadding-top 9px · padding-right 9px · padding-bottom 9px · padding-left 9pxLocate",
+      "form [51] · 390px\nrow-gap 11px · column-gap 11pxLocate"
+    ],
+    [
+      "Repeated pill shapes",
+      "Resolved",
+      "radius · weight 3 · −2 pts in original",
+      "span.flag [11] · 1024/768/390px\n200pxLocate",
+      "a.jump [15] · 1024/768/390px\n80pxLocate",
+      "a.jump [16] · 1024/768/390px\n80pxLocate",
+      "a.jump [17] · 1024/768/390px\n80pxLocate",
+      "article [26] · 1024/390px\n56pxLocate",
+      "article [31] · 1024/390px\n56pxLocate",
+      "article [36] · 1024/390px\n56pxLocate"
+    ],
+    [
+      "Tiny uppercase text",
+      "Resolved",
+      "caps · weight 3 · −1 pts in original",
+      "small [23] · 1024/768/390px\n9px · OUR WORKSHOPLocate"
+    ],
+    [
+      "Repetitive icon boxes",
+      "Resolved",
+      "icons · weight 3 · −1 pts in original",
+      "span.symbol [27] · 1024/768/390px\nrgb(211, 29, 80)Locate",
+      "span.symbol [32] · 1024/768/390px\nrgb(4, 104, 222)Locate",
+      "span.symbol [37] · 1024/768/390px\nrgb(2, 131, 111)Locate"
+    ],
+    [
+      "Navigation emoji",
+      "Resolved",
+      "emoji · weight 2 · −0 pts in original",
+      "span [6] · 1024/768/390px\n🔧Locate",
+      "a [7] · 1024/768/390px\n🚲 Visit usLocate"
+    ]
+  ]
+}

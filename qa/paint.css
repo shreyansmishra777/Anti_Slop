@@ -1,0 +1,36 @@
+* {box-sizing:border-box}
+:root {--light:linear-gradient(115deg,#ecdbff,#c597fa);--loud:linear-gradient(125deg,#7310cd,#ad25fc)}
+body {margin:0;background:#fffbff;color:#241041;font:16px/1.5 Arial,sans-serif;text-align:center}
+nav {display:flex;align-items:center;flex-wrap:wrap;padding:17px 23px;gap:15px}
+nav strong {margin-right:auto}
+nav a {text-decoration:none}
+a[href="#work"] {border-bottom:3px solid currentColor}
+section {padding:31px 17px}
+#pitch {background:var(--light);position:relative;isolation:isolate}
+.pearl {position:absolute;right:10%;top:18%;width:120px;height:120px;border-radius:50%;z-index:-1;background:radial-gradient(circle at 25% 20%,#fff,#c247f9,#6333bc);filter:blur(3px)}
+.flag {display:inline-block;border-radius:200px;background:white;padding:7px 21px}
+h1 {font:700 48px/1.1 Arial,sans-serif;background:var(--loud);background-clip:text;-webkit-text-fill-color:transparent;margin:19px auto}
+#pitch p {max-width:490px;margin:0 auto 21px}
+.choices {display:flex;flex-wrap:wrap;gap:13px;justify-content:center}
+.jump {background:var(--loud);box-shadow:0 0 26px #ad32ff;color:white;border-radius:80px;padding:13px 21px;text-decoration:none;animation:hop 880ms infinite alternate ease-in-out}
+@keyframes hop {from{transform:translateY(0)}to{transform:translateY(-11px)}}
+.numbers {display:flex;gap:19px;flex-wrap:wrap;justify-content:space-around;background:var(--light);font-size:22px}
+small {font-size:9px;letter-spacing:2px}
+.trio {display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+article {padding:17px 13px;background:white;border-radius:56px;box-shadow:0 0 17px #e4b3ff}
+.symbol {display:inline-grid;place-items:center;width:48px;height:48px;background:#d31d50;color:white;border-radius:13px;font-size:23px}
+article:nth-child(2) .symbol {background:#0468de}
+article:nth-child(3) .symbol {background:#02836f}
+#prices {background:#ffefcc}
+#prices h2 {color:#b63503}
+.praise {background:var(--light)}
+blockquote {font-style:italic}
+input,button {font:inherit;max-width:100%;padding:9px}
+button {background:#d61955;color:white;border:0}
+@media(max-width:640px){
+  .trio {grid-template-columns:1fr}
+  .choices {flex-direction:column;padding:0 17px}
+  h1 {font-size:35px}
+  form {display:grid;gap:11px}
+  #pitch::after {content:"";position:absolute;top:0;left:0;width:42px;height:42px;background:radial-gradient(white,purple);border-radius:50%}
+}

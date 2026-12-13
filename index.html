@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AntiSlop — AI speed. Human design quality.</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="samples.js"></script>
+<script defer src="render.js"></script>
+<script defer src="rules.js"></script>
+<script defer src="metrics.js"></script>
+<script defer src="context.js"></script>
+<script defer src="analysis.js"></script>
+<script defer src="composition.js"></script>
+<script defer src="transform.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="app.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body class="landing">
+<header class="top">
+  <h1><span class="mark" aria-hidden="true"></span>AntiSlop</h1>
+  <span class="tagline">AI speed. Human design quality.</span>
+  <span class="divider"></span>
+  <button id="source" class="plain" title="Edit source or switch website"><i data-icon="file"></i><span id="filename"></span><i data-icon="down"></i></button>
+  <button id="import"><i data-icon="upload"></i>Import<span class="wide"> website</span></button>
+  <div class="spacer"></div>
+  <button id="undo" class="plain" disabled><i data-icon="undo"></i>Undo</button>
+  <button id="export" disabled><i data-icon="download"></i>Export</button>
+  <button id="approve" class="primary" disabled><i data-icon="check"></i>Approve<span class="wide"> changes</span></button>
+</header>
+<section id="portal" role="main" aria-labelledby="welcome">
+  <h2 id="welcome">Analyze your website</h2>
+  <p>Find design issues and compare your page with a redesign, side by side.</p>
+  <div id="entry">
+    <button id="upload">
+      <i data-icon="upload"></i>
+      <span class="uploadText"><strong>Drop HTML and CSS files here</strong><span>One HTML page, stylesheets, or both · 1 MB total</span></span>
+      <span class="browse">Choose files</span>
+    </button>
+    <input id="files" type="file" accept=".html,.htm,.css,text/html,text/css" multiple hidden>
+    <label for="code">Or paste your code</label>
+    <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Paste HTML or CSS here"></textarea>
+    <div class="row submit">
+      <span id="inputStatus" role="status">Analysis runs locally in your browser.</span>
+      <button id="analyze" class="primary">Analyze Website<i data-icon="arrow"></i></button>
+    </div>
+    <div class="examples">
+      <span>Try an example</span>
+      <button id="sample" class="plain">NovaBoost</button>
+      <button id="legacy" class="plain">StudioFlow</button>
+    </div>
+  </div>
+</section>
+<main id="workspace" hidden>
+  <section class="canvas" aria-label="Website comparison">
+    <div class="toolbar">
+      <div class="switch" id="views" aria-label="Comparison view">
+        <button data-view="both" aria-pressed="true"><i data-icon="split"></i>Compare</button>
+        <button data-view="before" aria-pressed="false">Original</button>
+        <button data-view="after" aria-pressed="false">Redesign</button>
+        <button data-view="wipe" aria-pressed="false" title="Drag to compare the two designs">Slider</button>
+      </div>
+      <div class="switch devices" id="devices" aria-label="Preview size">
+        <button data-width="1024" aria-label="Desktop" title="Desktop · 1024px" aria-pressed="true"><i data-icon="desktop"></i></button>
+        <button data-width="768" aria-label="Tablet" title="Tablet · 768px" aria-pressed="false"><i data-icon="tablet"></i></button>
+        <button data-width="390" aria-label="Mobile" title="Mobile · 390px" aria-pressed="false"><i data-icon="mobile"></i></button>
+      </div>
+      <div class="right">
+        <button id="sizeMenu" class="plain" aria-label="Viewport width and zoom" title="Viewport width and zoom">Fit</button>
+        <button id="sync" class="plain" aria-pressed="true" title="Synchronize preview scrolling"><i data-icon="link"></i><span>Sync scroll</span></button>
+        <button id="expand" class="plain" aria-pressed="false" aria-label="Expand previews" title="Expand previews"><i data-icon="expand"></i></button>
+      </div>
+    </div>
+    <div id="stage" data-view="both">
+      <article id="left">
+        <h2>Original <span id="beforeScore"></span></h2>
+        <div class="sheet" id="original"></div>
+      </article>
+      <input id="divider" type="range" aria-label="Resize comparison" min="22" max="78" value="50">
+      <article id="right">
+        <h2><i data-icon="edit"></i>Redesign <span id="draft">Draft</span><span id="afterScore"></span></h2>
+        <div class="sheet" id="improved"></div>
+      </article>
+    </div>
+    <div class="foot"><span id="status" role="status"></span><button id="limits" class="plain"><i data-icon="info"></i>Preview limits</button></div>
+  </section>
+  <aside id="panel">
+    <div class="config">
+      <div class="row"><label for="mode">Redesign mode</label><button class="plain" id="brief">Edit brief</button></div>
+      <select id="mode">
+        <option value="quick">Quick Cleanup</option>
+        <option value="smart">Smart Redesign</option>
+        <option value="full" selected>Full Transformation</option>
+      </select>
+      <div id="art"><label for="direction" class="note">Design direction</label>
+        <select id="direction"><option value="">Automatic</option></select>
+      </div>
+      <p id="purpose"></p>
+      <div class="row designActions">
+        <button id="preview"><i data-icon="edit"></i>Preview redesign</button>
+        <button id="candidates">Compare directions</button>
+      </div>
+    </div>
+    <div class="overview">
+      <div class="row"><h2>Design quality</h2><span class="note">Estimate / 100</span></div>
+      <div class="scoreline"><strong id="scoreA">–</strong><i data-icon="arrow"></i><strong id="scoreB">–</strong><span id="delta"></span></div>
+      <div id="summary"></div>
+    </div>
+    <div id="tabs">
+      <button aria-pressed="true" data-tab="findings">Findings</button>
+      <button aria-pressed="false" data-tab="scores">Score</button>
+      <button aria-pressed="false" data-tab="history">History</button>
+    </div>
+    <div class="scroll">
+      <div id="findings"></div>
+      <div id="scores" hidden></div>
+      <div id="history" hidden></div>
+    </div>
+    <div class="tools">
+      <button id="fix">Apply Safe Fixes</button>
+      <button id="generate"><i data-icon="code"></i>Get prompt</button>
+    </div>
+  </aside>
+</main>
+<dialog id="inputDialog" aria-labelledby="inputTitle">
+  <div class="row"><h2 id="inputTitle">Website source</h2><button class="close plain" aria-label="Close" data-close>×</button></div>
+</dialog>
+<dialog id="infoDialog" aria-labelledby="infoTitle">
+  <div class="row"><h2 id="infoTitle"></h2><button class="close plain" aria-label="Close" data-close>×</button></div>
+  <div id="infoBody"></div>
+</dialog>
+</body>
+</html>

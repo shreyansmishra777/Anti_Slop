@@ -1,2 +1,21 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Reproduce the v3.0 release on machines with autocrlf enabled.
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.png binary
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Preserve mixed line endings from the release archive. The upload test
+# checks the exact SHA-256 of both input files.
+/qa/chainyard.html -text whitespace=cr-at-eol
+/qa/paint.css -text whitespace=cr-at-eol
+/tests/fixtures.cjs -text whitespace=cr-at-eol
+/render.js -text whitespace=cr-at-eol
+/samples.js -text whitespace=cr-at-eol

@@ -1,0 +1,211 @@
+[
+  {
+    "name": "Hospitality",
+    "category": "Hospitality",
+    "confidence": "High",
+    "style": "Premium",
+    "before": 62,
+    "after": 82,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Editorial",
+    "category": "Editorial",
+    "confidence": "High",
+    "style": "Editorial",
+    "before": 63,
+    "after": 82,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Corporate",
+    "category": "Corporate",
+    "confidence": "High",
+    "style": "Corporate",
+    "before": 62,
+    "after": 83,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Dashboard",
+    "category": "Dashboard",
+    "confidence": "High",
+    "style": "Technical",
+    "before": 61,
+    "after": 77,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Services",
+    "category": "Services",
+    "confidence": "High",
+    "style": "Corporate",
+    "before": 58,
+    "after": 85,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Software",
+    "category": "Software",
+    "confidence": "High",
+    "style": "Modern Minimal",
+    "before": 57,
+    "after": 85,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Shop",
+    "category": "Shop",
+    "confidence": "Medium",
+    "style": "Premium",
+    "before": 57,
+    "after": 82,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Portfolio",
+    "category": "Portfolio",
+    "confidence": "High",
+    "style": "Bold",
+    "before": 63,
+    "after": 86,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "General",
+    "category": "General",
+    "confidence": "Low",
+    "style": "Modern Minimal",
+    "before": 61,
+    "after": 83,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Product",
+    "category": "Shop",
+    "confidence": "Medium",
+    "style": "Premium",
+    "before": 63,
+    "after": 85,
+    "artwork": [
+      1,
+      1,
+      1
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": false,
+    "safe": true,
+    "fit": true
+  },
+  {
+    "name": "Quiet",
+    "category": "General",
+    "confidence": "Low",
+    "style": "Unchanged",
+    "before": 88,
+    "after": 88,
+    "artwork": [
+      0,
+      0,
+      0
+    ],
+    "open": [],
+    "added": [],
+    "repeat": true,
+    "unchanged": true,
+    "safe": true,
+    "fit": true
+  }
+]
